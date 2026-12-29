@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of a Customer Service Specialist focused on customer experience, communication, and issue resolution.">
+  <title>Fellie Canada | Customer Service Portfolio</title>
+  <style>
+    :root {
+      --navy: #17283d;
+      --navy-2: #223a55;
+      --ink: #263445;
+      --muted: #687789;
+      --paper: #f7f8fa;
+      --white: #ffffff;
+      --line: #e4e9ef;
+      --accent: #b18a58;
+      --accent-light: #f4eee6;
+      --shadow: 0 18px 50px rgba(23,40,61,.08);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    .nav-wrap {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    nav {
+      min-height: 70px; display: flex; align-items: center;
+      justify-content: space-between; gap: 24px;
+    }
+    .brand { font-weight: 750; letter-spacing: .02em; color: var(--navy); }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; gap: 22px; flex-wrap: wrap; font-size: .9rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); }
+    .hero {
+      color: var(--white);
+      background: linear-gradient(125deg, #17283d 0%, #223a55 65%, #304d68 100%);
+      padding: 92px 0 88px;
+      overflow: hidden;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.5fr .8fr; gap: 54px; align-items: center; }
+    .eyebrow {
+      color: #d9c3a6; text-transform: uppercase; letter-spacing: .17em;
+      font-size: .76rem; font-weight: 700;
+    }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: 1.08; margin: 18px 0; letter-spacing: -.045em; }
+    .hero p { color: #d7e0e9; max-width: 620px; font-size: 1.08rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+    .button {
+      display: inline-block; padding: 12px 20px; border-radius: 999px;
+      font-weight: 650; font-size: .92rem; transition: .2s ease;
+    }
+    .button-primary { background: var(--accent); color: white; }
+    .button-primary:hover { background: #9b7548; transform: translateY(-2px); }
+    .button-outline { border: 1px solid rgba(255,255,255,.42); color: white; }
+    .button-outline:hover { background: rgba(255,255,255,.1); }
+    .profile-card {
+      padding: 30px; border: 1px solid rgba(255,255,255,.18);
+      background: rgba(255,255,255,.08); border-radius: 24px;
+      box-shadow: 0 22px 55px rgba(0,0,0,.12);
+    }
+    .monogram {
+      width: 88px; height: 88px; border-radius: 50%;
+      display: grid; place-items: center; margin-bottom: 22px;
+      background: var(--accent-light); color: var(--navy);
+      font-family: Georgia, serif; font-size: 2rem;
+    }
+    .profile-card h2 { margin: 0 0 5px; font-size: 1.35rem; }
+    .profile-card p { margin: 0; font-size: .94rem; }
+    .profile-line { height: 1px; background: rgba(255,255,255,.2); margin: 22px 0; }
+    .profile-meta { color: #e2e9ef; font-size: .9rem; }
+    section { padding: 78px 0; }
+    .section-heading { margin-bottom: 30px; }
+    .section-kicker { color: var(--accent); text-transform: uppercase; letter-spacing: .15em; font-size: .73rem; font-weight: 750; }
+    h2.section-title { color: var(--navy); font-size: clamp(1.8rem, 3vw, 2.45rem); line-height: 1.2; margin: 8px 0 10px; letter-spacing: -.025em; }
+    .section-intro { color: var(--muted); max-width: 700px; margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 28px; }
+    .panel { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); }
+    .panel p:first-child { margin-top: 0; }
+    .panel p:last-child { margin-bottom: 0; }
+    .focus-list { display: grid; gap: 14px; }
+    .focus-item { display: flex; gap: 12px; align-items: flex-start; }
+    .check {
+      flex: 0 0 25px; height: 25px; border-radius: 50%;
+      display: grid; place-items: center; color: var(--accent);
+      background: var(--accent-light); font-weight: 800; font-size: .8rem;
+    }
+    .focus-item strong { display: block; color: var(--navy); }
+    .focus-item small { color: var(--muted); font-size: .88rem; }
+    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .skill-card {
+      background: white; border: 1px solid var(--line); border-radius: 15px;
+      padding: 23px; transition: .2s ease;
+    }
+    .skill-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .skill-icon { color: var(--accent); font-size: 1.35rem; }
+    .skill-card h3 { color: var(--navy); margin: 10px 0 6px; font-size: 1.05rem; }
+    .skill-card p { color: var(--muted); font-size: .9rem; margin: 0; }
+    .experience { border-left: 2px solid #d9c3a6; padding: 2px 0 2px 25px; margin-left: 8px; }
+    .experience-card { position: relative; background: white; border: 1px solid var(--line); border-radius: 15px; padding: 25px; }
+    .experience-card:before {
+      content: ""; position: absolute; left: -34px; top: 28px;
+      width: 16px; height: 16px; border-radius: 50%;
+      background: var(--accent); border: 4px solid var(--paper);
+    }
+    .experience-card h3 { margin: 0; color: var(--navy); }
+    .experience-card .role { color: var(--accent); font-weight: 650; margin: 3px 0 13px; }
+    .experience-card ul { padding-left: 19px; margin-bottom: 0; color: var(--muted); }
+    .experience-card li { margin: 7px 0; }
+    .competencies { background: #eef1f5; }
+    .competency-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+    .competency {
+      background: white; padding: 20px 22px; border-radius: 13px;
+      border: 1px solid #e2e7ed; color: var(--navy); font-weight: 650;
+    }
+    .competency span { display: block; color: var(--muted); font-weight: 400; font-size: .88rem; margin-top: 4px; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project-card { background: white; border: 1px solid var(--line); border-radius: 15px; padding: 25px; }
+    .project-card h3 { color: var(--navy); margin: 0 0 8px; }
+    .project-card p { color: var(--muted); margin: 0; font-size: .93rem; }
+    .tag { display: inline-block; margin: 14px 6px 0 0; padding: 5px 10px; border-radius: 30px; background: var(--accent-light); color: #805f38; font-size: .75rem; font-weight: 650; }
+    .contact {
+      background: var(--navy); color: white; padding: 70px 0;
+    }
+    .contact h2 { color: white; }
+    .contact p { color: #d5dee7; max-width: 650px; }
+    .contact-row { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 25px; }
+    .contact-note { font-size: .86rem; color: #b9c6d3; margin-top: 20px; }
+    footer { text-align: center; padding: 22px; color: var(--muted); font-size: .83rem; }
+    @media (max-width: 760px) {
+      .hero { padding: 68px 0; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .profile-card { max-width: 420px; }
+      .skills-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { gap: 12px; font-size: .8rem; }
+      nav { align-items: flex-start; flex-direction: column; padding: 15px 0; gap: 10px; }
+    }
+    @media (max-width: 520px) {
+      .container { width: min(100% - 30px, 1080px); }
+      section { padding: 58px 0; }
+      .skills-grid, .competency-grid, .project-grid { grid-template-columns: 1fr; }
+      .hero-actions { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-wrap">
+    <nav class="container" aria-label="Main navigation">
+      <a class="brand" href="#home">FELLIE <span>CANADA</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work Samples</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <header class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Professional Portfolio</div>
+        <h1>Customer care.<br>Clear solutions.<br>Meaningful impact.</h1>
+        <p>I am a customer service professional who values clear communication, thoughtful problem-solving, and dependable support. I work to make every customer interaction respectful, helpful, and solution-focused.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Get in touch</a>
+          <a class="button button-outline" href="#about">Explore my portfolio</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="monogram">FC</div>
+        <h2>Fellie Canada</h2>
+        <p>Customer Service Professional</p>
+        <div class="profile-line"></div>
+        <div class="profile-meta">Customer support · Case documentation · Issue resolution · Team coordination</div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">A little about me</div>
+          <h2 class="section-title">Professional, approachable, and solution-oriented.</h2>
+          <p class="section-intro">I believe excellent customer service starts with listening, understanding the concern, and guiding the customer toward a clear next step.</p>
+        </div>
+        <div class="about-grid">
+          <div class="panel">
+            <p>My customer service approach combines empathy with ownership. I aim to understand each concern, communicate information in a simple and accurate way, and follow the appropriate process to help move cases toward resolution.</p>
+            <p>I am comfortable supporting customers through different communication channels, documenting interactions, following up on pending concerns, and coordinating with relevant teams when additional assistance is needed.</p>
+            <p>I value continuous learning and look for opportunities to strengthen my communication, service quality, and problem-solving skills.</p>
+          </div>
+          <div class="panel">
+            <h3 style="margin-top:0;color:var(--navy)">What I bring</h3>
+            <div class="focus-list">
+              <div class="focus-item"><div class="check">✓</div><div><strong>Customer-first mindset</strong><small>Patient, respectful, and attentive support.</small></div></div>
+              <div class="focus-item"><div class="check">✓</div><div><strong>Clear communication</strong><small>Easy-to-understand guidance and updates.</small></div></div>
+              <div class="focus-item"><div class="check">✓</div><div><strong>Accountability</strong><small>Careful documentation and consistent follow-through.</small></div></div>
+              <div class="focus-item"><div class="check">✓</div><div><strong>Team collaboration</strong><small>Coordinating with teams to address customer needs.</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" style="background:#fff">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">Core capabilities</div>
+          <h2 class="section-title">Skills that support better service.</h2>
+          <p class="section-intro">A combination of interpersonal strengths and practical customer support capabilities.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">✦</div><h3>Customer Communication</h3><p>Professional, friendly, and clear communication across customer interactions.</p></article>
+          <article class="skill-card"><div class="skill-icon">◎</div><h3>Issue Resolution</h3><p>Understanding concerns, identifying next steps, and helping move issues forward.</p></article>
+          <article class="skill-card"><div class="skill-icon">◇</div><h3>Case Management</h3><p>Organizing case details, tracking pending items, and maintaining accurate notes.</p></article>
+          <article class="skill-card"><div class="skill-icon">↗</div><h3>Escalation Handling</h3><p>Recognizing cases that need specialist support and coordinating appropriate escalation.</p></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Adaptability</h3><p>Adjusting communication and approach to different customer needs and situations.</p></article>
+          <article class="skill-card"><div class="skill-icon">＋</div><h3>Team Collaboration</h3><p>Working with colleagues and partner teams to support timely case progress.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">Career background</div>
+          <h2 class="section-title">Professional experience.</h2>
+          <p class="section-intro">An overview of customer service responsibilities and day-to-day contributions.</p>
+        </div>
+        <div class="experience">
+          <article class="experience-card">
+            <h3>Customer Service Associate</h3>
+            <div class="role">Customer Support &amp; Service Operations</div>
+            <ul>
+              <li>Assist customers with questions, service concerns, and account-related inquiries through digital support channels.</li>
+              <li>Explain processes, requirements, and next steps using clear and customer-friendly language.</li>
+              <li>Document customer interactions and maintain organized case notes for continuity and follow-up.</li>
+              <li>Coordinate with relevant internal teams when concerns require further review or specialized assistance.</li>
+              <li>Monitor pending cases, provide appropriate updates, and set clear expectations about the next steps.</li>
+              <li>Maintain professionalism and empathy when handling sensitive, urgent, or challenging interactions.</li>
+            </ul>
+          </article>
+        </div>
+        <p style="color:var(--muted);font-size:.86rem;margin:18px 0 0 34px">Add your exact employer, employment dates, and any previous roles before publishing.</p>
+      </div>
+    </section>
+
+    <section class="competencies">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">How I work</div>
+          <h2 class="section-title">Key professional competencies.</h2>
+        </div>
+        <div class="competency-grid">
+          <div class="competency">Empathy &amp; active listening<span>Understanding the customer's concern before responding.</span></div>
+          <div class="competency">Quality-focused communication<span>Providing accurate, consistent, and easy-to-follow information.</span></div>
+          <div class="competency">Process &amp; policy awareness<span>Following established procedures and escalating when appropriate.</span></div>
+          <div class="competency">Follow-through &amp; ownership<span>Keeping track of next steps and communicating case progress.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">Selected work</div>
+          <h2 class="section-title">Work samples &amp; professional highlights.</h2>
+          <p class="section-intro">Examples of the kind of work I do. These are general descriptions, not actual customer records.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Customer Communication Samples</h3>
+            <p>Examples of concise, empathetic, and professional customer responses for common inquiries, follow-ups, and service updates.</p>
+            <span class="tag">Written communication</span><span class="tag">Customer experience</span>
+          </article>
+          <article class="project-card">
+            <h3>Case Documentation &amp; Follow-up</h3>
+            <p>Structured examples showing how to summarize a concern, record actions taken, identify pending items, and communicate next steps.</p>
+            <span class="tag">Documentation</span><span class="tag">Case tracking</span>
+          </article>
+          <article class="project-card">
+            <h3>Escalation &amp; Coordination</h3>
+            <p>Demonstrations of clear escalation summaries and coordination practices that help specialist teams review customer concerns.</p>
+            <span class="tag">Problem-solving</span><span class="tag">Collaboration</span>
+          </article>
+          <article class="project-card">
+            <h3>Continuous Learning</h3>
+            <p>A commitment to developing product knowledge, improving service quality, and learning better ways to support customers.</p>
+            <span class="tag">Learning</span><span class="tag">Professional growth</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-kicker">Let's connect</div>
+        <h2 class="section-title">Thank you for visiting my portfolio.</h2>
+        <p>I welcome opportunities to connect with professionals and organizations that value excellent customer experiences, collaboration, and continuous improvement.</p>
+        <div class="contact-row">
+          <a class="button button-primary" href="mailto:your.email@example.com">Email me</a>
+          <a class="button button-outline" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+        <div class="contact-note">Replace the sample email and LinkedIn link with your own details before publishing.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year">2026</span> Fellie Canada · Professional Portfolio
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
