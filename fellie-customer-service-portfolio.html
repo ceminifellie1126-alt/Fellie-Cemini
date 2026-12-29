@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional portfolio of Fellie Canada, Customer Service Professional.">
+<title>Fellie Canada | Customer Service Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#91445f;--wine-dark:#713249;--ink:#29272a;--muted:#777178;--pink:#f8edf1;--line:#eadfe4;--white:#fff;--paper:#fffdfd}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+header.site-header{height:76px;border-bottom:1px solid #eee8eb;background:rgba(255,255,255,.94);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}
+nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:24px;color:var(--wine);line-height:1.1}
+.brand small{display:block;font:700 8px "DM Sans",sans-serif;letter-spacing:2px;color:#9b9297;margin-top:5px}
+.navlinks{display:flex;align-items:center;gap:25px;font-size:12px;color:#625d61}.navlinks a:hover{color:var(--wine)}
+.hero{position:relative;overflow:hidden;padding:105px 0 112px;background:radial-gradient(ellipse at 91% 20%,#f5dce5 0,rgba(245,220,229,.5) 17%,transparent 39%),radial-gradient(ellipse at 3% 100%,#fff0f4 0,transparent 32%),#fff}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:78px;align-items:center}
+.kicker{font-size:11px;letter-spacing:2.3px;text-transform:uppercase;color:var(--wine);font-weight:800}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif}
+h1{font-size:clamp(54px,7vw,88px);letter-spacing:-2.8px;line-height:1.08;margin:18px 0 22px}
+h1 span{color:var(--wine)}
+.subtitle{font-size:22px;line-height:1.65;font-weight:600;max-width:680px;margin:0 0 17px;color:#454047}
+.intro{max-width:670px;color:var(--muted);font-size:16px;line-height:1.9}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:29px}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);padding:12px 21px;border-radius:30px;font-size:13px;font-weight:700;transition:.2s}
+.btn.primary{background:var(--wine);border-color:var(--wine);color:#fff}.btn.primary:hover{background:var(--wine-dark);transform:translateY(-2px)}
+.btn.secondary{background:#fff}.btn.secondary:hover{border-color:var(--wine);color:var(--wine)}
+.profile{background:rgba(255,255,255,.78);border:1px solid #eadfe4;border-radius:29px;padding:38px 34px 32px;text-align:center;box-shadow:0 20px 55px rgba(92,53,69,.07)}
+.avatar{width:158px;height:158px;margin:0 auto 24px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,#f4dce5,#e8c5d2);border:9px solid #f7e9ef;color:var(--wine);font:700 47px "Playfair Display",serif;box-shadow:0 8px 25px #a66b8120}
+.profile h2{font-size:27px;margin:0 0 3px}.profile .role{font-size:13px;color:var(--muted)}
+.rule{height:1px;background:var(--line);margin:25px 0 18px}.contactline{text-align:left;color:var(--wine);font-size:12px;margin:8px 0;overflow-wrap:anywhere}
+.profile .btn{width:100%;margin-top:12px;background:#fff8fa;color:var(--wine)}
+section{padding:82px 0}.section-head{margin-bottom:32px}.eyebrow{color:var(--wine);font-size:10px;letter-spacing:2px;font-weight:800;text-transform:uppercase}
+.section-title{font-size:clamp(34px,4vw,47px);line-height:1.2;margin:8px 0 10px;color:var(--ink)}
+.lead{color:var(--muted);max-width:720px;margin:0}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:19px;padding:27px;box-shadow:0 12px 35px rgba(70,45,55,.035)}
+.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}.card h3{font-size:23px;margin:0 0 15px}
+.bullet{display:flex;gap:12px;margin:13px 0;color:var(--muted);font-size:14px}.dot{color:var(--wine);font-weight:800}
+.soft{background:#fcf5f8}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.skill{background:#fff;border:1px solid var(--line);border-radius:16px;padding:23px}
+.skill .symbol{font-size:23px;color:var(--wine)}.skill h3{font-size:19px;margin:8px 0 5px}.skill p{font-size:13px;color:var(--muted);margin:0}
+.timeline{border-left:2px solid #e7cbd6;margin-left:8px;padding-left:25px}
+.job{position:relative;background:#fff;border:1px solid var(--line);border-radius:17px;padding:26px}
+.job:before{content:"";position:absolute;left:-34px;top:29px;width:14px;height:14px;background:var(--wine);border:4px solid #fff;border-radius:50%}
+.job h3{font-size:24px;margin:0}.job .jobmeta{color:var(--wine);font-size:13px;font-weight:700;margin:4px 0 13px}.job ul{color:var(--muted);padding-left:20px;margin-bottom:0}.job li{padding:4px 0}
+.two{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.feature{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.feature h3{font-size:20px;margin:0 0 7px}.feature p{font-size:13px;color:var(--muted);margin:0}
+.pills{margin-top:13px}.pill{display:inline-block;background:#f8edf1;color:var(--wine-dark);border-radius:20px;padding:5px 10px;font-size:10px;font-weight:700;margin:3px 4px 0 0}
+.contact-section{background:#2b2429;color:#fff;padding:72px 0}.contact-section .section-title{color:#fff}.contact-section .lead{color:#d8cdd2}
+.contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.contact-section .btn.secondary{color:var(--wine)}
+.note{font-size:12px;color:#c8b9c1;margin-top:20px}
+footer{text-align:center;color:#8b8287;padding:22px;font-size:11px;border-top:1px solid var(--line)}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:38px}.profile{max-width:480px}.about-grid{grid-template-columns:1fr}.grid3{grid-template-columns:repeat(2,1fr)}.navlinks{gap:13px;flex-wrap:wrap;justify-content:flex-end}}
+@media(max-width:580px){.wrap{width:calc(100% - 32px)}header.site-header{height:auto}nav{padding:14px 0;align-items:flex-start;flex-direction:column}.navlinks{justify-content:flex-start;gap:10px 16px;font-size:11px}.hero{padding:67px 0 74px}h1{font-size:54px}.subtitle{font-size:18px}.profile{padding:30px 23px}.grid3,.two{grid-template-columns:1fr}section{padding:61px 0}}
+</style>
+</head>
+<body>
+<header class="site-header"><nav class="wrap">
+  <a class="brand" href="#home">Fellie Canada<small>CUSTOMER SERVICE PROFESSIONAL</small></a>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#leadership">Leadership</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div>
+    <div class="kicker">CUSTOMER EXPERIENCE · SERVICE DELIVERY · CASE MANAGEMENT</div>
+    <h1>Fellie <span>Canada.</span></h1>
+    <p class="subtitle">Customer Service Professional | Customer Experience | Case Management &amp; Escalations</p>
+    <p class="intro">Customer-focused professional committed to delivering clear, empathetic, and reliable support. Experienced in understanding customer concerns, documenting cases, coordinating with internal teams, and guiding customers through the next steps toward resolution.</p>
+    <div class="actions"><a class="btn primary" href="#experience">Explore Experience</a><a class="btn secondary" href="#contact">Contact Me</a></div>
+  </div>
+  <aside class="profile">
+    <div class="avatar">FC</div>
+    <h2>Customer Service</h2>
+    <div class="role">Customer Support · Case Handling · Service Quality</div>
+    <div class="rule"></div>
+    <div class="contactline">your.email@example.com</div>
+    <div class="contactline">Your City, Philippines</div>
+    <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn Profile</a>
+  </aside>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">ABOUT ME</div><h2 class="section-title">People-focused service, backed by ownership.</h2><p class="lead">I believe a positive customer experience begins with listening, understanding the concern, and communicating a clear path forward.</p></div>
+  <div class="about-grid">
+    <article class="card"><p>I am a customer service professional who values empathy, accuracy, and accountability. My approach is to understand each customer's situation, provide information in simple and respectful language, and take the appropriate steps to move concerns toward resolution.</p><p>I work with customer inquiries, case documentation, follow-ups, and coordination with relevant teams. I also value continuous learning and improving the quality and consistency of every interaction.</p></article>
+    <aside class="card"><h3>Professional strengths</h3>
+      <div class="bullet"><span class="dot">✦</span><span>Empathetic and attentive customer communication</span></div>
+      <div class="bullet"><span class="dot">✦</span><span>Clear case summaries and documentation</span></div>
+      <div class="bullet"><span class="dot">✦</span><span>Ownership, follow-through, and escalation</span></div>
+      <div class="bullet"><span class="dot">✦</span><span>Collaboration and continuous improvement</span></div>
+    </aside>
+  </div>
+</div></section>
+
+<section class="soft" id="experience"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">EXPERIENCE</div><h2 class="section-title">Supporting customers with care and clarity.</h2><p class="lead">A summary of responsibilities and contributions in customer service operations.</p></div>
+  <div class="timeline"><article class="job">
+    <h3>Customer Service Associate</h3><div class="jobmeta">Customer Support &amp; Service Operations · [Company Name] · [Employment Dates]</div>
+    <ul>
+      <li>Handle customer inquiries and concerns through digital customer support channels.</li>
+      <li>Explain product or service processes, requirements, and next steps in clear, customer-friendly language.</li>
+      <li>Document interactions, maintain accurate case notes, and monitor pending concerns.</li>
+      <li>Coordinate with internal teams for cases requiring further investigation or specialized support.</li>
+      <li>Provide timely follow-ups and set realistic expectations about case progress and resolution timelines.</li>
+      <li>Maintain professionalism and empathy when assisting customers in challenging situations.</li>
+    </ul>
+  </article></div>
+  <p style="font-size:12px;color:var(--muted);margin:15px 0 0 34px">Replace the bracketed details with your exact employment information.</p>
+</div></section>
+
+<section id="leadership"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">LEADERSHIP &amp; COLLABORATION</div><h2 class="section-title">Contributing beyond the conversation.</h2><p class="lead">Professional habits that help teams deliver consistent and dependable customer support.</p></div>
+  <div class="two">
+    <article class="feature"><h3>Cross-team coordination</h3><p>Working with relevant teams to share complete case context, clarify pending actions, and support efficient handling.</p></article>
+    <article class="feature"><h3>Escalation ownership</h3><p>Recognizing when a concern needs additional review and preparing clear, factual escalation details.</p></article>
+    <article class="feature"><h3>Service quality mindset</h3><p>Using clear language, following processes, and aiming for accurate and consistent customer communication.</p></article>
+    <article class="feature"><h3>Continuous learning</h3><p>Building product knowledge and strengthening communication, problem-solving, and professional skills.</p></article>
+  </div>
+</div></section>
+
+<section class="soft" id="skills"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">CORE SKILLS</div><h2 class="section-title">Capabilities I bring to the role.</h2></div>
+  <div class="grid3">
+    <article class="skill"><div class="symbol">✧</div><h3>Customer Communication</h3><p>Professional, friendly, and easy-to-understand responses.</p></article>
+    <article class="skill"><div class="symbol">◎</div><h3>Problem-Solving</h3><p>Understanding concerns and identifying practical next steps.</p></article>
+    <article class="skill"><div class="symbol">◇</div><h3>Case Management</h3><p>Organized case notes, tracking, and follow-up.</p></article>
+    <article class="skill"><div class="symbol">↗</div><h3>Escalation Handling</h3><p>Clear handovers and coordination for complex concerns.</p></article>
+    <article class="skill"><div class="symbol">♡</div><h3>Empathy &amp; Patience</h3><p>Respectful support, including during difficult interactions.</p></article>
+    <article class="skill"><div class="symbol">＋</div><h3>Team Collaboration</h3><p>Sharing context and working toward customer-focused outcomes.</p></article>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">EDUCATION &amp; DEVELOPMENT</div><h2 class="section-title">Always learning. Always improving.</h2><p class="lead">Add your educational background, relevant training, certifications, and professional development here.</p></div>
+  <div class="two">
+    <article class="feature"><h3>Education</h3><p>[Degree / Course]<br>[School Name] · [Year]</p></article>
+    <article class="feature"><h3>Training &amp; Certifications</h3><p>[Training or Certification Name]<br>[Provider] · [Year]</p></article>
+  </div>
+</div></section>
+
+<section class="contact-section" id="contact"><div class="wrap">
+  <div class="eyebrow" style="color:#e3b8c8">CONTACT</div><h2 class="section-title">Let's connect.</h2>
+  <p class="lead">I welcome opportunities to connect with teams and organizations that value customer experience, service quality, and professional growth.</p>
+  <div class="contact-actions"><a class="btn primary" href="mailto:your.email@example.com">Email Me</a><a class="btn secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn Profile</a></div>
+  <p class="note">Update the sample email address and LinkedIn URL with your own details before publishing.</p>
+</div></section>
+</main>
+<footer>© <span id="year"></span> Fellie Canada · Professional Portfolio</footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
